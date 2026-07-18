@@ -1,16 +1,47 @@
-# React + Vite
+# 🛒 React E-Commerce Product Store
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is my first dynamic React application. It displays a list of products with prices, discounts, and ratings, all rendered dynamically from a JavaScript array.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Check out the live version here:  
+[https://ecommercereact-application.netlify.app/]
 
-## React Compiler
+## 📸 Screenshots
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+_(Optional: You can drag and drop an image of your website here later)_
 
-## Expanding the ESLint configuration
+## 🛠️ Built With
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React 18** (with Vite)
+- **JavaScript (ES6)**
+- **CSS3** (Flexbox & Grid)
+- **Netlify** (Deployment)
+
+## 🔥 Features
+
+- ✅ Dynamic rendering using `.map()` method
+- ✅ Reusable `ProductCard` component with Props
+- ✅ Conditional rendering (Discount & Bestseller badges)
+- ✅ Unique `key` props for performance
+- ✅ Fully responsive design
+
+## 📂 Folder Structure
+
+src/
+├── components/
+│ ├── ProductCard.jsx
+│ ├── Navbar.jsx
+│ └── ...
+├── data.js
+└── App.jsx
+
+## 🏃 How to run it locally
+
+1. Clone this repo: `git clone [Your GitHub URL]`
+2. Install dependencies: `npm install`
+3. Run the server: `npm run dev`
+
+## 📞 Connect with me
+
+[www.linkedin.com/in/vishwaspoojary]
