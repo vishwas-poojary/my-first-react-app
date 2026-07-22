@@ -1,46 +1,58 @@
 # 🛒 React E-Commerce Product Store
 
-This is my first dynamic React application. It displays a list of products with prices, discounts, and ratings, all rendered dynamically from a JavaScript array.
+This is a fully functional e-commerce product listing application built with React. It features dynamic product rendering, cart management, wishlist, dark mode, search, filters, sorting, and slide-out drawers—all powered by React hooks and state management.
 
 ## 🚀 Live Demo
 
 Check out the live version here:  
 [https://ecommercereact-application.netlify.app/]
 
-## 📸 Screenshots
-
-_(Optional: You can drag and drop an image of your website here later)_
 
 ## 🛠️ Built With
 
 - **React 18** (with Vite)
-- **JavaScript (ES6)**
-- **CSS3** (Flexbox & Grid)
-- **Netlify** (Deployment)
-
+- **JavaScript (ES6+)** – Array methods, arrow functions, destructuring, spread operator
+- **CSS3** – Flexbox, Grid, animations, responsive design, dark mode
+- **Vercel** – Continuous deployment
+  
 ## 🔥 Features
 
-- ✅ Dynamic rendering using `.map()` method
-- ✅ Reusable `ProductCard` component with Props
-- ✅ Conditional rendering (Discount & Bestseller badges)
-- ✅ Unique `key` props for performance
-- ✅ Fully responsive design
+✅ **Dynamic Rendering** – Product list rendered using `.map()` from an array of objects  
+✅ **Reusable Components** – `ProductCard`, `Navbar`, `Hero`, `Stats`, `Footer`  
+✅ **Props & Destructuring** – Clean component communication  
+✅ **Conditional Rendering** – Discount badges, Bestseller tags, empty states  
+✅ **Unique Keys** – `key` prop for optimal performance  
+✅ **Fully Responsive** – Works perfectly on mobile, tablet, and desktop  
+✅ **Add to Cart** – Update quantity or remove items  
+✅ **Cart Drawer** – Slide-out panel to review cart items  
+✅ **Wishlist** – Toggle wishlist with heart icon  
+✅ **Wishlist Drawer** – View all wishlisted products  
+✅ **Dark Mode** – Toggle theme, persists in `localStorage`  
+✅ **Search Bar** – Search products by name or brand  
+✅ **Brand Filter** – Filter products by brand (auto-generated from data)  
+✅ **Sorting** – Sort by price (low/high), rating, and discount  
+✅ **Reset Filters** – One-click clear all active filters  
+✅ **Cart Summary** – Fixed bottom bar showing item count and total price (clickable)  
+✅ **Empty State** – Friendly message when no products match your filters  
+
 
 ## 📂 Folder Structure
-
 src/
 ├── components/
-│ ├── ProductCard.jsx
 │ ├── Navbar.jsx
-│ └── ...
+│ ├── Hero.jsx
+│ ├── Stats.jsx
+│ ├── ProductCard.jsx
+│ ├── ProductCard.css
+│ ├── CartDrawer.jsx
+│ ├── WishlistDrawer.jsx
+│ └── Footer.jsx
+├── App.jsx
+├── App.css
 ├── data.js
-└── App.jsx
+├── main.jsx
+└── index.css
 
-## 🏃 How to run it locally
-
-1. Clone this repo: `git clone [Your GitHub URL]`
-2. Install dependencies: `npm install`
-3. Run the server: `npm run dev`
 
 ## 📞 Connect with me
 
