@@ -5,7 +5,7 @@ This is a fully functional e-commerce product listing application built with Rea
 ## 🚀 Live Demo
 
 Check out the live version here:  
-[my-first-react-app-murex-three.vercel.app]
+[https://my-first-react-app-murex-three.vercel.app/]
 
 
 ## 🛠️ Built With
