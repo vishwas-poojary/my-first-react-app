@@ -1,18 +1,21 @@
 const products = [
+  // ---- Original 4 products ----
   {
     id: 1,
     name: 'Apple iMac 27"',
+    brand: "Apple",
     price: 149999,
     originalPrice: 179999,
     discount: 17,
     rating: 4.8,
     bestseller: true,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8DGtEeG4PIbFFGJ2X-FpuxcUi1jmf2INTZOgcIxHSHQ&s",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUIek-B1FWFnz-kXi2Kj05trpZUoTd0ebClvfij6XReQ&s=10",
   },
   {
     id: 2,
     name: "iPhone 17 Pro Max",
+    brand: "Apple",
     price: 89999,
     originalPrice: 99999,
     discount: 10,
@@ -24,29 +27,32 @@ const products = [
   {
     id: 3,
     name: 'iPad Pro 12.9"',
+    brand: "Apple",
     price: 109999,
     originalPrice: 129999,
     discount: 15,
     rating: 4.7,
     bestseller: false,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3pDMCX7SHvFpA_XoRiFrW45MDNXJ63r8BN5qJ-UkoOQ&s=10",
+      "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=400&auto=format&fit=crop",
   },
   {
     id: 4,
     name: "PlayStation 5",
+    brand: "Sony",
     price: 49999,
     originalPrice: 54999,
     discount: 9,
     rating: 4.8,
     bestseller: false,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxToA_k4Y7ROSFIb2C4fjru9K5E4mJPeeezJwY6Kf9Sg&s=10",
+      "https://images.unsplash.com/photo-1606813907291-d86efa9b94db?w=400&auto=format&fit=crop",
   },
-  // Add more products (at least 30) – you can generate with ChatGPT or manually
+  // ---- Extra 20 Products (with brand) ----
   {
     id: 5,
     name: "Samsung Galaxy S24 Ultra",
+    brand: "Samsung",
     price: 129999,
     originalPrice: 149999,
     discount: 13,
@@ -58,28 +64,31 @@ const products = [
   {
     id: 6,
     name: 'MacBook Air M3 15"',
+    brand: "Apple",
     price: 114999,
     originalPrice: 129999,
     discount: 12,
     rating: 4.8,
     bestseller: false,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzgU-8k9SDLUCAGxDjjPglIH_uiQrYCbruYseRAE1q9A&s",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqutDl5NHZ53pF9BQ8Mv4qfzcZPpU6BjL8ODa4Nl6JEA&s",
   },
   {
     id: 7,
     name: "Sony WH-1000XM5",
+    brand: "Sony",
     price: 29999,
     originalPrice: 34999,
     discount: 14,
     rating: 4.7,
     bestseller: false,
     image:
-      "data:image/webp;base64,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",
+      "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=400&auto=format&fit=crop",
   },
   {
     id: 8,
     name: "Dell XPS 16 OLED",
+    brand: "Dell",
     price: 159999,
     originalPrice: 179999,
     discount: 11,
@@ -91,6 +100,7 @@ const products = [
   {
     id: 9,
     name: "Apple Watch Series 10",
+    brand: "Apple",
     price: 45999,
     originalPrice: 49999,
     discount: 8,
@@ -102,28 +112,31 @@ const products = [
   {
     id: 10,
     name: "Nothing Phone (2a)",
+    brand: "Nothing",
     price: 34999,
     originalPrice: 39999,
     discount: 13,
     rating: 4.4,
     bestseller: false,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh4OPyL0_3-AxY17qf4WiVDmKKekQ8d7i2c0b88B5Kxw&s",
+      "data:image/jpeg;base64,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",
   },
   {
     id: 11,
     name: "Logitech MX Mechanical",
+    brand: "Logitech",
     price: 15999,
     originalPrice: 18999,
     discount: 16,
     rating: 4.5,
     bestseller: false,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqJnU-nbxKakNmv1-Vgs5hhtcigwKNj93zCMM27ymQYA&s",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwLx6EwCSNurYp4IkyP8pJ5HEEMeRe1jZxAG3b7K0ddQ&s",
   },
   {
     id: 12,
     name: 'iPad Air 13" M2',
+    brand: "Apple",
     price: 79999,
     originalPrice: 89999,
     discount: 11,
@@ -135,6 +148,7 @@ const products = [
   {
     id: 13,
     name: "Bose QuietComfort Ultra",
+    brand: "Bose",
     price: 35999,
     originalPrice: 39999,
     discount: 10,
@@ -146,6 +160,7 @@ const products = [
   {
     id: 14,
     name: 'LG 32" UltraFine 4K',
+    brand: "LG",
     price: 89999,
     originalPrice: 104999,
     discount: 14,
@@ -157,6 +172,7 @@ const products = [
   {
     id: 15,
     name: "Asus ROG Zephyrus G16",
+    brand: "Asus",
     price: 169999,
     originalPrice: 189999,
     discount: 11,
@@ -168,17 +184,19 @@ const products = [
   {
     id: 16,
     name: "OnePlus Nord 4",
+    brand: "OnePlus",
     price: 29999,
     originalPrice: 32999,
     discount: 9,
     rating: 4.2,
     bestseller: false,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5lGizVtL8fkcFC6Ek_GuJoat6rkqrJIQCmtJg_XQOtw&s",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqBNT_r9IUc9EF6H9TKli4QyVaymlk-Wk0f4h-BNP_mQ&s",
   },
   {
     id: 17,
     name: "Samsung Galaxy Tab S9 Ultra",
+    brand: "Samsung",
     price: 99999,
     originalPrice: 119999,
     discount: 17,
@@ -190,6 +208,7 @@ const products = [
   {
     id: 18,
     name: "JBL Flip 6 Bluetooth Speaker",
+    brand: "JBL",
     price: 9999,
     originalPrice: 12999,
     discount: 23,
@@ -201,6 +220,7 @@ const products = [
   {
     id: 19,
     name: "Razer Basilisk V3 Pro",
+    brand: "Razer",
     price: 11999,
     originalPrice: 14999,
     discount: 20,
@@ -212,17 +232,19 @@ const products = [
   {
     id: 20,
     name: "Xiaomi 14 Ultra",
+    brand: "Xiaomi",
     price: 79999,
     originalPrice: 89999,
     discount: 11,
     rating: 4.4,
     bestseller: false,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1mR8aUKLbKV1CTrVFQdAUxZx-y7WIEznIQ6t4c6IOIA&s",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV0GcIDzfxwznHSxPejYZHlEmg7JxoPQR5H-uC3ykqzw&s=10",
   },
   {
     id: 21,
     name: "SteelSeries Arctis Nova Pro",
+    brand: "SteelSeries",
     price: 24999,
     originalPrice: 29999,
     discount: 17,
@@ -234,17 +256,19 @@ const products = [
   {
     id: 22,
     name: "Google Pixel 8 Pro",
+    brand: "Google",
     price: 84999,
     originalPrice: 99999,
     discount: 15,
     rating: 4.6,
     bestseller: false,
     image:
-      "https://images.unsplash.com/photo-1696446701796-da61225697cc?w=400&auto=format&fit=crop",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnU6zMkSmLFPWDtemuq3fJ6Y8O42R6cBG6W7YoLTSLyQ&s=10",
   },
   {
     id: 23,
     name: 'HP Spectre x360 16"',
+    brand: "HP",
     price: 139999,
     originalPrice: 159999,
     discount: 13,
@@ -256,13 +280,14 @@ const products = [
   {
     id: 24,
     name: "Garmin Fenix 8 Solar",
+    brand: "Garmin",
     price: 89999,
     originalPrice: 104999,
     discount: 14,
     rating: 4.8,
     bestseller: true,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEF24Guqt_bhcLbcUvxkBNBt5pOEZarcIjwcBphpqZLQ&s=10",
+      "https://images.unsplash.com/photo-1544117519-31a4b719223d?w=400&auto=format&fit=crop",
   },
 ];
 

@@ -4,8 +4,45 @@
   box-sizing: border-box;
 }
 
+:root {
+  --bg-primary: #f8f9fa;
+  --bg-card: #ffffff;
+  --bg-secondary: #f1f2f6;
+  --text-primary: #2d3436;
+  --text-secondary: #636e72;
+  --border-color: #e9ecef;
+  --input-bg: #ffffff;
+  --input-border: #ddd;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  --shadow-hover: 0 12px 30px rgba(0, 0, 0, 0.12);
+  --drawer-bg: #ffffff;
+  --drawer-footer-bg: #fafbfc;
+  --navbar-border: #e9ecef;
+  --accent-color: #0984e3;
+  --item-border: #f1f2f6;
+}
+
+body.dark-theme {
+  --bg-primary: #0f172a;
+  --bg-card: #1e293b;
+  --bg-secondary: #1e293b;
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --border-color: #334155;
+  --input-bg: #1e293b;
+  --input-border: #475569;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  --shadow-hover: 0 12px 30px rgba(0, 0, 0, 0.5);
+  --drawer-bg: #1e293b;
+  --drawer-footer-bg: #0f172a;
+  --navbar-border: #334155;
+  --accent-color: #38bdf8;
+  --item-border: #334155;
+}
+
 body {
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-  background: #f8f9fa;
-  color: #333;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
