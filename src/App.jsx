@@ -12,10 +12,39 @@ import products from "./data";
 function App() {
   // ---------- ALL STATES ----------
   // Cart state: array of products with quantity
-  const [cartItems, setCartItems] = useState([]);
+  const [cartItems, setCartItems] = useState(() => {
+    const savedCart = localStorage.getItem("techstore-cart");
+    if (savedCart) {
+      try {
+        return JSON.parse(savedCart);
+      } catch (error) {
+        console.error("problem", error);
+        return [];
+      }
+    }
+    return [];
+  });
+
+  useEffect(() => {
+    localStorage.setItem("techstore-cart", JSON.stringify(cartItems));
+  }, [cartItems]);
 
   // Wishlist state: array of product IDs
-  const [wishlist, setWishlist] = useState([]);
+  const [wishlist, setWishlist] = useState(() => {
+    const savedWishlist = localStorage.getItem("techstore-wishlist");
+    if (savedWishlist) {
+      try {
+        return JSON.parse(savedWishlist);
+      } catch (error) {
+        console.error("Problem", error);
+        return [];
+      }
+    }
+    return [];
+  });
+  useEffect(() => {
+    localStorage.setItem("techstore-wishlist", JSON.stringify(wishlist));
+  }, [wishlist]);
 
   // Search term state
   const [searchTerm, setSearchTerm] = useState("");
